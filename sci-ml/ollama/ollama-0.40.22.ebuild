@@ -13,6 +13,8 @@ LICENSE=""
 SLOT="0"
 KEYWORDS="~amd64"
 
+S="${WORKDIR}"
+
 DEPEND=""
 RDEPEND="acct-user/ollama"
 BDEPEND="app-arch/zstd"
