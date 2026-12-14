@@ -3,7 +3,7 @@
 
 EAPI=8
 
-inherit systemd
+inherit systemd unpacker
 
 DESCRIPTION="Get up and running with large language models"
 HOMEPAGE="https://ollama.com/"
@@ -19,7 +19,7 @@ BDEPEND="app-arch/zstd"
 
 src_install() {
 	dobin bin/ollama
-	insinto usr/lib
+	insinto /usr/lib
 	doins -r lib/ollama
 
 	systemd_dounit "${FILESDIR}/ollama.service"
