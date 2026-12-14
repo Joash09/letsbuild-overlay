@@ -18,8 +18,8 @@ RDEPEND="acct-user/ollama"
 BDEPEND="app-arch/zstd"
 
 src_install() {
-	dobin /usr/ollama
-	insinto /usr/lib
+	dobin bin/ollama
+	insinto usr/lib
 	doins -r lib/ollama
 
 	systemd_dounit "${FILESDIR}/ollama.service"
